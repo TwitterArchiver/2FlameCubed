@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1667423809148981248",
+    "conversation_id": "2111699616106450963",
+    "created_at": "2026-10-18T06:03:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T07:03:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111699616106450963"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1693295976562192384",
+          "start": 3,
+          "username": "BackpirchCrew"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111699616106450963",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 50
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111630815054496020",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BackpirchCrew: The Joint Typhoon Warning Center must be too preoccupied with the FSU-Miami game, because they just maintained Super Typ…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25436,
+        "height": 1230,
+        "media_key": "13_2111627390631727105",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111627390631727105/img/PxvkP-7P2gDg_6i5.jpg",
+        "public_metrics": {
+          "view_count": 4663
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111627390631727105/vid/avc1/750x720/RpXJlvl8UuWJXhMJ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111627390631727105/pl/ba6kMrRscBhIdY0Q.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111627390631727105/vid/avc1/374x360/7KNbZyGeFHiiGRo7.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111627390631727105/vid/avc1/280x270/8QXuAr3Rdw--4E_I.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111627390631727105/vid/avc1/1284x1230/OWjWrOQ5A5cbL1Zt.mp4"
+          }
+        ],
+        "width": 1284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1667423809148981248",
+        "conversation_id": "2111699616106450963",
+        "created_at": "2026-10-18T06:03:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:03:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111699616106450963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1693295976562192384",
+              "start": 3,
+              "username": "BackpirchCrew"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111699616106450963",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 50
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111630815054496020",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BackpirchCrew: The Joint Typhoon Warning Center must be too preoccupied with the FSU-Miami game, because they just maintained Super Typ…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111627390631727105"
+          ]
+        },
+        "author_id": "1693295976562192384",
+        "conversation_id": "2111630815054496020",
+        "created_at": "2026-10-18T01:29:53.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:29:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111630815054496020"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ezhz9ZX6rA",
+              "end": 302,
+              "expanded_url": "https://x.com/BackpirchCrew/status/2111630815054496020/video/1",
+              "media_key": "13_2111627390631727105",
+              "start": 279,
+              "url": "https://t.co/ezhz9ZX6rA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111630815054496020",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111627390631727105"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "The Joint Typhoon Warning Center must be too preoccupied with the FSU-Miami game, because they just maintained Super Typhoon Champi at the exact same 150 MPH (240 kph) intensity estimate that they had 6 hours ago.\n\nOver that time, the storm’s eye temperature has warmed by ~25 C (up to a scorching new high of -15.26 C), indicating a massive increase of sinking air. In other words, it is a literal scientific impossibility that Champi’s core pressure hasn’t fallen at all since this afternoon.\n\nMake no mistake, you are looking at a high-end Category 5 Typhoon that is as violent a pinhole-eye storm as you will ever see."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 8714,
+          "like_count": 265,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 50
+        },
+        "reply_settings": "everyone",
+        "text": "The Joint Typhoon Warning Center must be too preoccupied with the FSU-Miami game, because they just maintained Super Typhoon Champi at the exact same 150 MPH (240 kph) intensity estimate that they had 6 hours ago.\n\nOver that time, the storm’s eye temperature has warmed by ~25 C https://t.co/ezhz9ZX6rA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-10T06:50:02.000Z",
+        "description": "天空，人与未来 ｜Space , the final frontier 🖖 姐姐&恋人 @AmeI0923",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 44,
+                "username": "AmeI0923"
+              }
+            ]
+          }
+        },
+        "id": "1667423809148981248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111699616106450963",
+        "name": "flame",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667423809148981248/1777608764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040820876879491072/YKJr3h8b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 1102,
+          "like_count": 6562,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 529
+        },
+        "url": "",
+        "username": "2FlameCubed",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-20T16:17:32.000Z",
+        "description": "We provide advanced analysis and live coverage of tropical cyclones worldwide. Follow for hourly updates.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "backpirchweather.com",
+                "end": 23,
+                "expanded_url": "http://backpirchweather.com",
+                "start": 0,
+                "url": "https://t.co/ev23Tfe9N8"
+              }
+            ]
+          }
+        },
+        "id": "1693295976562192384",
+        "is_identity_verified": false,
+        "location": "The Eye",
+        "most_recent_tweet_id": "2111686868417089820",
+        "name": "Backpirch Weather",
+        "pinned_tweet_id": "1694426486579626182",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1693295976562192384/1692548492",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693296304745525248/Nn9za1DX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31441,
+          "following_count": 68,
+          "like_count": 58597,
+          "listed_count": 374,
+          "media_count": 5488,
+          "tweet_count": 15326
+        },
+        "url": "https://t.co/ev23Tfe9N8",
+        "username": "BackpirchCrew",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

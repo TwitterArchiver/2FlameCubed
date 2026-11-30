@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1667423809148981248",
+    "conversation_id": "2122575249946685820",
+    "created_at": "2026-11-17T06:19:09.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T07:19:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122575249946685820"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1507395177412845572",
+          "start": 3,
+          "username": "dognamemeow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122575249946685820",
+    "lang": "tl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 494
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122396316710088761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dognamemeow: *mwuah mwuah smooch smooch mwuah mwuah* …and they were both girls"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1667423809148981248",
+        "conversation_id": "2122575249946685820",
+        "created_at": "2026-11-17T06:19:09.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T07:19:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122575249946685820"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1507395177412845572",
+              "start": 3,
+              "username": "dognamemeow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122575249946685820",
+        "lang": "tl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 494
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122396316710088761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dognamemeow: *mwuah mwuah smooch smooch mwuah mwuah* …and they were both girls"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1507395177412845572",
+        "conversation_id": "2122396316710088761",
+        "created_at": "2026-11-16T18:28:08.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:28:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122396316710088761"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/princepspinat/…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/princepspinat/status/2122048505329918405",
+              "start": 66,
+              "url": "https://t.co/KrLBUMw7OV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122396316710088761",
+        "lang": "tl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 248,
+          "impression_count": 27398,
+          "like_count": 5018,
+          "quote_count": 6,
+          "reply_count": 15,
+          "retweet_count": 494
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122048505329918405",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "*mwuah mwuah smooch smooch mwuah mwuah* …and they were both girls https://t.co/KrLBUMw7OV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-10T06:50:02.000Z",
+        "description": "天空，人与未来 ｜Space , the final frontier 🖖 姐姐&恋人 @AmeI0923",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 44,
+                "username": "AmeI0923"
+              }
+            ]
+          }
+        },
+        "id": "1667423809148981248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122575249946685820",
+        "name": "flame",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667423809148981248/1777608764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040820876879491072/YKJr3h8b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 1102,
+          "like_count": 7819,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 551
+        },
+        "url": "",
+        "username": "2FlameCubed",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-25T16:33:23.000Z",
+        "description": "",
+        "id": "1507395177412845572",
+        "is_identity_verified": false,
+        "location": "it/they/she | 💉2/28/23",
+        "most_recent_tweet_id": "2122555896819802371",
+        "name": "one million ants",
+        "pinned_tweet_id": "1914939032473391408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1507395177412845572/1778960756",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089191956945793024/1o0d0tYa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 495,
+          "like_count": 119506,
+          "listed_count": 2,
+          "media_count": 424,
+          "tweet_count": 4088
+        },
+        "url": "",
+        "username": "dognamemeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

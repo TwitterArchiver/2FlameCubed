@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1667423809148981248",
+    "conversation_id": "2120446060359463073",
+    "created_at": "2026-11-11T14:03:32.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T15:03:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120517786904752428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2019464858006351872",
+          "start": 0,
+          "username": "kuluoyiluo002"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120517786904752428",
+    "in_reply_to_user_id": "2019464858006351872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120446060359463073",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kuluoyiluo002 呜呜呜，伊洛酱不要啊……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2120446050796527616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1WctcbYAAOENh.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1667423809148981248",
+        "conversation_id": "2120446060359463073",
+        "created_at": "2026-11-11T14:03:32.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:03:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120517786904752428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2019464858006351872",
+              "start": 0,
+              "username": "kuluoyiluo002"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120517786904752428",
+        "in_reply_to_user_id": "2019464858006351872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120446060359463073",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kuluoyiluo002 呜呜呜，伊洛酱不要啊……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120446050796527616"
+          ]
+        },
+        "author_id": "2019464858006351872",
+        "conversation_id": "2120446060359463073",
+        "created_at": "2026-11-11T09:18:31.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T10:18:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120446060359463073"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Uclm9RIxf3",
+              "end": 71,
+              "expanded_url": "https://x.com/kuluoyiluo002/status/2120446060359463073/photo/1",
+              "media_key": "3_2120446050796527616",
+              "start": 48,
+              "url": "https://t.co/Uclm9RIxf3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120446060359463073",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120446050796527616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 171,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "提前处理好一些奖杯奖牌小挂件之类没用的东西应该可以减低家人在收拾遗物的负担和精神伤害吧喵..？ https://t.co/Uclm9RIxf3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-10T06:50:02.000Z",
+        "description": "天空，人与未来 ｜Space , the final frontier 🖖 姐姐&恋人 @AmeI0923",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 44,
+                "username": "AmeI0923"
+              }
+            ]
+          }
+        },
+        "id": "1667423809148981248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120517786904752428",
+        "name": "flame",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667423809148981248/1777608764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040820876879491072/YKJr3h8b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 270,
+          "following_count": 1101,
+          "like_count": 7649,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 549
+        },
+        "url": "",
+        "username": "2FlameCubed",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-05T17:35:26.000Z",
+        "description": "u/1f365*ｴｽﾄﾗｼﾞｵｰﾙ // 网瘾少女 / 常年性耳背 / 过敏性鼻炎 / 反OD圣体 / 血清素综合症享受者 / 可的索两极憎恨爱好者 / 药源短缺 × 戒断战士 //《六⭐️干员伊洛为你所用～！》// ✞️被神遗弃的少女✞ //",
+        "id": "2019464858006351872",
+        "is_identity_verified": false,
+        "location": "VR2",
+        "most_recent_tweet_id": "2120446060359463073",
+        "name": "✞✞ 伊洛² ✞✞　🫧🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019464858006351872/1793702634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107038547249410048/NBA--X2E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 173,
+          "like_count": 273,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 274
+        },
+        "url": "",
+        "username": "kuluoyiluo002",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
